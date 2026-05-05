@@ -11,7 +11,7 @@ export default function AutismLogo({ size = "md", className = "" }: { size?: "sm
   return (
     <div className={`${dimensions[size]} ${className} relative flex items-center justify-center`}>
       <img 
-        src="https://raw.githubusercontent.com/stackblitz/stackblitz-images/main/autism-puzzle-logo.png" // Placeholder URL for now, user can replace or I will assume the upload exists as /logo.png in a real scenario
+        src="/images/autismo.jpg" // Placeholder URL for now, user can replace or I will assume the upload exists as /logo.png in a real scenario
         alt="Mundo Singular Logo" 
         className="w-full h-full object-contain"
         referrerPolicy="no-referrer"
